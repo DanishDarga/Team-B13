@@ -17,5 +17,5 @@ document.getElementById('loginForm').addEventListener('submit', function (e) {
 
     error.textContent = '';
     // TODO: replace with real auth logic
-    alert(`Logged in as ${email}`);
+    window.location.href = 'home.html';
 });
