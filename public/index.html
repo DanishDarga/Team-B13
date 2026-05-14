@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="nav-logo">Portfolio</div>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Feature 1: Hero -->
+  <section id="hero">
+    <img id="avatar" src="" alt="Avatar" />
+    <h1 id="hero-name">Loading...</h1>
+    <h2 id="hero-title"></h2>
+    <p id="hero-tagline"></p>
+    <a href="#projects" class="btn">View My Work</a>
+  </section>
+
+  <!-- Feature 2: About -->
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-card">
+      <p id="about-bio"></p>
+      <div class="about-links">
+        <span id="about-location">📍 </span>
+        <a id="about-github" href="#" target="_blank">GitHub</a>
+        <a id="about-linkedin" href="#" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature 3: Skills -->
+  <section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div id="skills-list"></div>
+  </section>
+
+  <!-- Feature 4: Projects -->
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div id="projects-grid"></div>
+  </section>
+
+  <!-- Feature 5: Contact -->
+  <section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <form id="contact-form">
+      <input type="text" id="c-name" placeholder="Your Name" required />
+      <input type="email" id="c-email" placeholder="Your Email" required />
+      <textarea id="c-message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+      <p id="form-status"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2024 Portfolio. Built with ❤️ and deployed via CI/CD.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
